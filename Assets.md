@@ -7,8 +7,8 @@
 
 ### Asset Sources
 
-| Asset Type | Date Accessed | Link | Description | License Type | Proof |          |
-| ---------- | ------------- | ---- | ----------- | ------------ | ----- |
+| Asset Type | Date Accessed | Link | Description | License Type | Proof |
+| :--------- | :------------ | :--- | :---------- | :----------- | :---- |
 | asset | date | link | description | license | proof |
 
 [Back to top ^](#)
