@@ -1,3 +1,5 @@
+# Game Design Document
+
 ## Table of Contents
   * [Game Design](#game-design)
     * [Objective](#objective)
@@ -84,24 +86,22 @@ There are several ways that levels increase in difficulty over time:
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 Minimum Viable Product: 10 rounds of play, of increasing difficulty and variable topics, are loaded consecutively. Clicking SocialMediaStatus buttons are linked appropriately to the level of the Popularity Meter.
 
 #### Week 1 
-(7/7 - 7/11/2014)
-* [goals for the week]
 
-* Implement platformer physics
-  * Add gravity to all entities/objects
-  * Entity movement
-    * Jump
-    * Climbing
-    * Resolve player/enemy death
-* Control scheme for player
+_07/11/2014 - 07/11/2014_
+
+* Create placeholder assets for Main Menu and Gameplay screens
+* Create layout for Main Menu and Gameplay screens in SpriteBuilder
+* Implement main tapping interaction for user on ```SocialMediaStatus``` actions
 
 #### Week 2
-(7/14 - 7/18/2014) - _finishing a playable build_
+
+_07/14/2014 - 07/18/2014_
+
+_finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 
 * Implement keys and gates
@@ -109,7 +109,9 @@ Minimum Viable Product: 10 rounds of play, of increasing difficulty and variable
   * Start implementing objects immune to rewind
 
 #### Week 3
-(7/21 - 7/25/2014)
+
+_07/21/2014 - 07/25/2014_
+
 * [goals for the week]
 
 * Finish and polish rewind implementation
@@ -117,6 +119,9 @@ Minimum Viable Product: 10 rounds of play, of increasing difficulty and variable
 * Save user data -- how many bacon collected in each level
 
 #### Week 4
+
+_07/28/2014 - 08/101/2014_
+
 (7/28 - 8/1/2014) - _finishing core gameplay_
 * [goals for the week, should be finishing all core gameplay]
 
@@ -124,14 +129,20 @@ Minimum Viable Product: 10 rounds of play, of increasing difficulty and variable
 * Refine control scheme
 
 #### Week 5
-(8/4 - 8/8/2014)
+
+_08/04/2014 - 08/08/2014_
+
 * [goals for the week]
 
 * Level select scene
 * Determine what other polish is needed
 
 #### Week 6
-(8/11 - 8/15/2014) - _finishing the polish_
+
+_08/11/2014 - 08/15/2014_
+
+_finishing the polish_
+
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 * Work on rewinding particle effects
