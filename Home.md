@@ -1,3 +1,1 @@
-## Table of Contents
-
-  * [Game Design Document](Game Design Document)
+See sidebar for wiki navigation.
