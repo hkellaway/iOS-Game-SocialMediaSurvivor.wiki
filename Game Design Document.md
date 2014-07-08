@@ -21,20 +21,24 @@
 
 #### Objective
 
-Given what topics are trending for the day — re-circulate, favorite, and avoid the correct social media statuses (akin to re-tweeting, re-pinning, re-tumbling popular content) to maintain the social popularity of the company you work for. The popularity of the company cannot fall below a certain threshold, or the player is fired.
+Given what topics are trending for the day — re-circulate, favorite, block, and avoid the correct social media statuses (akin to re-tweeting, re-pinning, re-tumbling popular content) to maintain the social popularity of the company you work for. The social popularity of the company cannot fall below a certain threshold, or the player is fired.
 
 #### Gameplay Mechanics
 
-The gameplay centers around clicking the correct action (re-circulate, favorite, block) on SocialMediaStatus objects that are scrolling by at increasingly quick rates/increasingly variable content; once a SocialMediaStatus object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing with correctly interacting with/avoiding SocialMediaStatus objects.
+The gameplay centers around clicking the correct action (re-circulate, favorite, block) on SocialMediaStatus objects that are scrolling by; once a SocialMediaStatus object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing at correctly interacting with/avoiding SocialMediaStatus objects.
 
-Additionally, users can click a button to head to another screen where the objectives for the level are listed - however, SocialMediaStatus objects will continue to scroll by.
+Additionally, users can click a button to head to another screen where the objectives for the level are listed - however, SocialMediaStatus objects will continue to scroll by and opportunities to increase popularity may be missed.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
 
-Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
+Levels are focused around dealing with all of the SocialMediaStatus updates for the day — either re-circulating, favoriting, blocking, or simply avoiding interaction.
 
-Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
+There are several ways that levels increase in difficulty over time:
+
+  1. The SocialMediaStream where SocialMediaStatuses are displayed will increase in speed each day
+  1. SocialMediaStatuses will have different levels of importance based on who is sharing them and if the content is Positive/Negative/Neutral
+  1. Random rules are introduced in the course of the day - e.g. a new topic needs to be re-circulated
+  1. Additional SocialMediaPlatforms will be introduced (e.g. “Twitter” *and* “Pinterest”) that have different circumstances around what should be re-circulated/favorited/avoided
 
 [Back to top ^](#)
 
