@@ -1,1 +1,3 @@
-Welcome to the harlan-kellaway wiki!
+## Table of Contents
+
+  * [Game Design Document](Game Design Document)
