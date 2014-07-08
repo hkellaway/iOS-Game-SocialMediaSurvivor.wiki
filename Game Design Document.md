@@ -20,9 +20,8 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
 
-Collect all the bacon in each level. Levels should feature a single puzzle and focus on of reflex based challenges. This rule might be broken in early levels while the controls are being taught.
+Given what topics are trending for the day — re-circulate, favorite, and avoid the correct social media statuses (akin to re-tweeting, re-pinning, re-tumbling popular content) to maintain the social popularity of the company you work for. The popularity of the company cannot fall below a certain threshold, or the player is fired.
 
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
@@ -86,6 +85,8 @@ Since the controls rely on swipes and not a joystick like normal platformers, le
 
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+
+Minimum Viable Product: 10 rounds of play, of increasing difficulty and variable topics, are loaded consecutively. Clicking SocialMediaStatus buttons are linked appropriately to the level of the Popularity Meter.
 
 #### Week 1 
 (7/7 - 7/11/2014)
