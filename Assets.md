@@ -8,7 +8,7 @@
 ### Asset Sources
 
 | ID | Asset Source | Date Accessed | Link | Type | License Type | Proof |
-| :--------- | :------------ | :--- | :---------- | :----------- | :---- |
+| :- | :---- | :------------ | :--- | :---------- | :----------- | :---- |
 | 1 | App Icon | 07/08/2014 | http://appicontemplate.com/ | Line Icons | Informal | [Asset Proof: App Icon Template](https://github.com/mgwu-students/harlan-kellaway.wiki/raw/master/Images/assetproof_appicontemplate.tiff) |
 | 2 | Pixeden | 07/08/2014 | http://www.pixeden.com/media-icons/tab-bar-icons-ios-7 | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway.wiki/raw/master/Images/assetproof_pixeden1.tiff) |
 | 3 | Pixeden | 07/08/2014 | http://www.pixeden.com/media-icons/tab-bar-icons-ios-7-vol2 | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway.wiki/raw/master/Images/assetproof_pixeden2.tiff) |
