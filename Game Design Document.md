@@ -25,7 +25,7 @@ Given what topics are trending for the day — re-circulate, favorite, block, an
 
 #### Gameplay Mechanics
 
-The gameplay centers around clicking the correct action (re-circulate, favorite, block) on ```SocialMediaStatus``` objects that are scrolling by; once a ```SocialMediaStatus``` object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing at correctly interacting with/avoiding ```SocialMediaStatus``` objects.
+The gameplay centers around clicking the correct action (re-circulate, favorite, block (for spambots)) on ```SocialMediaStatus``` objects that are scrolling by; once a ```SocialMediaStatus``` object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing at correctly interacting with/avoiding ```SocialMediaStatus``` objects.
 
 Additionally, users can click a button to head to another screen where the objectives for the level are listed - however, ```SocialMediaStatus``` objects will continue to scroll by and opportunities to increase popularity may be missed.
 
@@ -51,7 +51,7 @@ There are several ways that levels increase in difficulty over time:
 * Main Menu (needs continue button to avoid level select when possible)
 * Gameplay
 * Inbox (this will list current tasks for the day and, in later levels, new tasks introduced mid-day)
-* End of Day (as each level is completed, stats and user progress towards next promotion is displayed)
+* Progress Report (as each level is completed, stats and user progress towards next promotion is displayed)
 * Restart (will display: Rank, option to share Rank on real-life social media, ability to restart the game)
 
 #### Controls/Input
@@ -61,23 +61,23 @@ There are several ways that levels increase in difficulty over time:
 * Tap ```Inbox``` button to review daily tasks
 
 #### Classes/CCBs
-* Scenes
-  * [list SpriteBuilder scenes used]
-* Nodes/Sprites
-  * [list SpriteBuilder nodes/sprites used]
 
 * Scenes
   * Main Menu
-  * Level Select
   * Gameplay
+  * Inbox
+  * Progress Report
+  * Restart
+
 * Nodes/Sprites
-  * Entity (abstract superclass)
-    * Player
-    * Enemy
-  * WorldObject (abstract superclass)
-    * Bacon
-    * Keys
-    * Gates
+  * ```SocialMediaStream```
+  * ```SocialMediaStatus```
+  * ```SocialMediaStatusAction```
+    * ```ReCirculate``` button
+    * ```Favorite``` button
+    * ```Block``` button
+  * ```PopularityMeter```
+  * ```TimeClock``` (displays how much time is left int he workday)
 
 [Back to top ^](#)
 
