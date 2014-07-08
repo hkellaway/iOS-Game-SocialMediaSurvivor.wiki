@@ -24,11 +24,10 @@
 Given what topics are trending for the day — re-circulate, favorite, and avoid the correct social media statuses (akin to re-tweeting, re-pinning, re-tumbling popular content) to maintain the social popularity of the company you work for. The popularity of the company cannot fall below a certain threshold, or the player is fired.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
 
-The game uses normal platformer physics. A player can move, jump and climb. Enemies are killed by jumping on top of them. The world contains the player, enemies, platforms, and objects (e.g. bacon, keys, gates).
+The gameplay centers around clicking the correct action (re-circulate, favorite, block) on SocialMediaStatus objects that are scrolling by at increasingly quick rates/increasingly variable content; once a SocialMediaStatus object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing with correctly interacting with/avoiding SocialMediaStatus objects.
 
-The player can rewind time (all the way to the start of the level). In early levels rewind can be used to undo mistakes. In later levels the game will introduce objects that are do not rewind. An example of this would be a key at the bottom of a pit the player cannot jump out of. The play jumps down to retrieve the key and then rewinds time -- the key will come back to the top of the pit with the player. This will allow for more variation in level creation.
+Additionally, users can click a button to head to another screen where the objectives for the level are listed - however, SocialMediaStatus objects will continue to scroll by.
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
