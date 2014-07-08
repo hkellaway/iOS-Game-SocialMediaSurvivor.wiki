@@ -115,7 +115,7 @@ Goal: Finish a playable build
 _07/21/2014 - 07/25/2014_
 
 * Finish and polish ```SocialMediaStatus``` user interaction and effect on ```PopularityMeter```
-* Implement multiple days (i.e. levels) being configurable based on speed of ```SocialmMediaStream```
+* Implement multiple days (i.e. levels) being configurable based on speed of ```SocialMediaStream```
 * Implement ranking system for number of days completed successfully by user
 * Playtest!
 
@@ -123,8 +123,9 @@ _07/21/2014 - 07/25/2014_
 
 _07/28/2014 - 08/101/2014_
 
-(7/28 - 8/1/2014) - _finishing core gameplay_
-* [goals for the week, should be finishing all core gameplay]
+(7/28 - 8/1/2014)
+
+Goal: Finish core gameplay
 
 * Refine levels
 * Refine Screens further - Main Menu, Gameplay, Inbox, Progress Report, Restart
@@ -135,20 +136,16 @@ _07/28/2014 - 08/101/2014_
 
 _08/04/2014 - 08/08/2014_
 
-* [goals for the week]
-
-* Level select scene
+* Implement storyline around introduction of new social media applications
+* Update Inbox scene to accommodate displaying tasks for multiple social media applications
 * Determine what other polish is needed
 
 #### Week 6
 
 _08/11/2014 - 08/15/2014_
 
-_finishing the polish_
+Goal: Finish polishing
 
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
-
-* Work on rewinding particle effects
 * Integrate analytics
 * Screenshots
 * Write game description for App store
