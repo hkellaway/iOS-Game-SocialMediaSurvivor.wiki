@@ -15,8 +15,6 @@
     * [Week 5](#week-5)
     * [Week 6](#week-6)
 
-[Back to top ^](#)
-
 ---
 
 ### Game Design
@@ -30,6 +28,9 @@
 #### Level Design
 [describe what a typical level or puzzle would look like]
 
+[Back to top ^](#)
+
+---
 
 ### Technical
 
@@ -45,9 +46,13 @@
 * Nodes/Sprites
   * [list SpriteBuilder nodes/sprites used]
 
+[Back to top ^](#)
+
+---
 
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+
 #### Week 1 
 (7/7 - 7/11/2014)
 
