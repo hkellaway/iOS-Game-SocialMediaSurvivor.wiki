@@ -25,20 +25,20 @@ Given what topics are trending for the day — re-circulate, favorite, block, an
 
 #### Gameplay Mechanics
 
-The gameplay centers around clicking the correct action (re-circulate, favorite, block) on SocialMediaStatus objects that are scrolling by; once a SocialMediaStatus object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing at correctly interacting with/avoiding SocialMediaStatus objects.
+The gameplay centers around clicking the correct action (re-circulate, favorite, block) on ```SocialMediaStatus``` objects that are scrolling by; once a ```SocialMediaStatus``` object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing at correctly interacting with/avoiding ```SocialMediaStatus``` objects.
 
-Additionally, users can click a button to head to another screen where the objectives for the level are listed - however, SocialMediaStatus objects will continue to scroll by and opportunities to increase popularity may be missed.
+Additionally, users can click a button to head to another screen where the objectives for the level are listed - however, ```SocialMediaStatus``` objects will continue to scroll by and opportunities to increase popularity may be missed.
 
 #### Level Design
 
-Levels are focused around dealing with all of the SocialMediaStatus updates for the day — either re-circulating, favoriting, blocking, or simply avoiding interaction.
+Levels are focused around dealing with all of the ```SocialMediaStatus``` updates for the day — either re-circulating, favoriting, blocking, or simply avoiding interaction.
 
 There are several ways that levels increase in difficulty over time:
 
-  1. The SocialMediaStream where SocialMediaStatuses are displayed will increase in speed each day
-  1. SocialMediaStatuses will have different levels of importance based on who is sharing them and if the content is Positive/Negative/Neutral
+  1. The ```SocialMediaStream``` where ```SocialMediaStatus```es are displayed will increase in speed each day
+  1. ```SocialMediaStatus```es will have different levels of importance based on who is sharing them and if the content is Positive/Negative/Neutral
   1. Random rules are introduced in the course of the day - e.g. a new topic needs to be re-circulated
-  1. Additional SocialMediaPlatforms will be introduced (e.g. “Twitter” *and* “Pinterest”) that have different circumstances around what should be re-circulated/favorited/avoided
+  1. Additional ```SocialMediaPlatform```s will be introduced (e.g. “Twitter” *and* “Pinterest”) that have different circumstances around what should be re-circulated/favorited/avoided
 
 [Back to top ^](#)
 
@@ -47,11 +47,11 @@ There are several ways that levels increase in difficulty over time:
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
 
 * Main Menu (needs continue button to avoid level select when possible)
-* Level Select
 * Gameplay
+* Inbox (this will list current tasks for the day and, in later levels, new tasks introduced mid-day)
+* Restart (will display: Score/Rank, option to share Score/Rank on real-life social media, ability to restart the game)
 
 #### Controls/Input
 [describe the control scheme used in the game]
