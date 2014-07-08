@@ -77,3 +77,5 @@
 #### Week 6
 (8/11 - 8/15/2014) - _finishing the polish_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
+
+[Back to top ^](#)
