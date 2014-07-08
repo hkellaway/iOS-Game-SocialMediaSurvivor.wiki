@@ -96,17 +96,19 @@ _07/11/2014 - 07/11/2014_
 * Create placeholder assets for Main Menu and Gameplay screens
 * Create layout for Main Menu and Gameplay screens in SpriteBuilder
 * Implement main tapping interaction for user on ```SocialMediaStatus``` actions
+* Implement scrolling of ```SocialMediaStream```
+* Implement generation of daily tasks
 
 #### Week 2
 
 _07/14/2014 - 07/18/2014_
 
-_finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+Goal: Finish a playable build
 
-* Implement keys and gates
-* Rewind implementation -- get started on this ASAP!!
-  * Start implementing objects immune to rewind
+* Implement generation of ```SocialMediaStatus``` content based on tasks
+* Implement connection of ```PopularityMeter``` level to user interaction with ```SocialMediaStatus```es
+* Implement simple Inbox to remind user of daily tasks
+* Implement Game Over state triggered by ```Popularity``` meter falling below a certain threshold by the end of the day
 
 #### Week 3
 
