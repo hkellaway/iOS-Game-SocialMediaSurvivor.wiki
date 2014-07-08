@@ -51,17 +51,14 @@ There are several ways that levels increase in difficulty over time:
 * Main Menu (needs continue button to avoid level select when possible)
 * Gameplay
 * Inbox (this will list current tasks for the day and, in later levels, new tasks introduced mid-day)
-* Restart (will display: Score/Rank, option to share Score/Rank on real-life social media, ability to restart the game)
+* End of Day (as each level is completed, stats and user progress towards next promotion is displayed)
+* Restart (will display: Rank, option to share Rank on real-life social media, ability to restart the game)
 
 #### Controls/Input
-[describe the control scheme used in the game]
 
-* Swipe based controls
-* Swipe left/right to move left/right
-* Swipe up to jump
-* Tap to cancel movement
-* When near ladder, swipe up/down to climb
-* Tap and hold to rewind time
+* Tap-based controls
+* Tap ```SocialMediaStatus``` object (on recirculate/favorite/block as appropriate)
+* Tap ```Inbox``` button to review daily tasks
 
 #### Classes/CCBs
 * Scenes
