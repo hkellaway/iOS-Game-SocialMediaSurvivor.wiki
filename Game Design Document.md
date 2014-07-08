@@ -108,17 +108,16 @@ Goal: Finish a playable build
 * Implement generation of ```SocialMediaStatus``` content based on tasks
 * Implement connection of ```PopularityMeter``` level to user interaction with ```SocialMediaStatus```es
 * Implement simple Inbox to remind user of daily tasks
-* Implement Game Over state triggered by ```Popularity``` meter falling below a certain threshold by the end of the day
+* Implement Game Over state triggered by ```PopularityMeter``` falling below a certain threshold by the end of the day
 
 #### Week 3
 
 _07/21/2014 - 07/25/2014_
 
-* [goals for the week]
-
-* Finish and polish rewind implementation
-* Level design -- playtest often!!
-* Save user data -- how many bacon collected in each level
+* Finish and polish ```SocialMediaStatus``` user interaction and effect on ```PopularityMeter```
+* Implement multiple days (i.e. levels) being configurable based on speed of ```SocialmMediaStream```
+* Implement ranking system for number of days completed successfully by user
+* Playtest!
 
 #### Week 4
 
@@ -127,8 +126,10 @@ _07/28/2014 - 08/101/2014_
 (7/28 - 8/1/2014) - _finishing core gameplay_
 * [goals for the week, should be finishing all core gameplay]
 
-* Refine levels -- playtest even more often!!
-* Refine control scheme
+* Refine levels
+* Refine Screens further - Main Menu, Gameplay, Inbox, Progress Report, Restart
+* Playtest!
+
 
 #### Week 5
 
