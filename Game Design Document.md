@@ -72,14 +72,12 @@ There are several ways that levels increase in difficulty over time:
   * Restart
 
 * Nodes/Sprites
-  * ```SocialMediaStream```
   * ```SocialMediaStatus```
-  * ```SocialMediaStatusAction```
     * ```ReCirculate``` button
     * ```Favorite``` button
     * ```Block``` button
   * ```PopularityMeter```
-  * ```TimeClock``` (displays how much time is left int he workday)
+  * ```Clock``` (displays how much time is left int he workday)
 
 [Back to top ^](#)
 
