@@ -8,8 +8,8 @@
 ### Asset Sources
 
 | ID | Source | Date | Link | Type | License | Proof |
-| :- | :—---- | :--- | :--- | :--- | :------ | :---- |
-| 1 | App Icon | 07/08/2014 | http://appicontemplate.com/ | Line Icons | Informal | [Asset Proof: App Icon Template](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_appicontemplate.tiff) |
+| :- | :------| :--- | :--- | :--- | :------ | :---- |
+| 1 | App Icon Template | 07/08/2014 | http://appicontemplate.com/ | Line Icons | Informal | [Asset Proof: App Icon Template](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_appicontemplate.tiff) |
 | 2 | Pixeden | 07/08/2014 | http://www.pixeden.com/media-icons/tab-bar-icons-ios-7 | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_pixeden1.tiff) |
 | 3 | Pixeden | 07/08/2014 | http://www.pixeden.com/media-icons/tab-bar-icons-ios-7-vol2 | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_pixeden2.tiff) |
 | 4 | Pixeden | 07/08/2014 | http://www.pixeden.com/media-icons/tab-bar-icons-ios-7-vol3 | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_pixeden3.tiff) |
@@ -19,7 +19,7 @@
 | 8 | Alex Peattie | 07/08/2014 | http://alexpeattie.com/projects/justvector_icons/ | Social Media Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_alexpeattie1.tiff) |
 | 9 | design modo | 07/08/2014 | http://designmodo.com/linecons-free/ | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo1.tiff) |
 | 10 | Weblays | 07/08/2014 | http://www.webalys.com/minicons/icons-free-pack.php | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo1.tiff) |
-| 10 | Nasty Icons | 07/09/2014 | http://nastyicons.com | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_nastyicons1.tiff) |
-| 11 | design modo | 07/10/2014 | http://www.webalys.com/minicons/icons-free-pack.php | UI Kit| Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo2.tiff) |
+| 11 | Nasty Icons | 07/09/2014 | http://nastyicons.com | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_nastyicons1.tiff) |
+| 12 | design modo | 07/10/2014 | http://www.webalys.com/minicons/icons-free-pack.php | UI Kit| Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo2.tiff) |
 
 [Back to top ^](#)
