@@ -21,5 +21,6 @@
 | 10 | Weblays | 07/08/2014 | http://www.webalys.com/minicons/icons-free-pack.php | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo1.tiff) |
 | 11 | Nasty Icons | 07/09/2014 | http://nastyicons.com | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_nastyicons1.tiff) |
 | 12 | design modo | 07/10/2014 | http://www.webalys.com/minicons/icons-free-pack.php | UI Kit| Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo2.tiff) |
+| 12 | Piotr Kowatkowski | 07/10/2014 | http://ikons.piotrkowatkowski.com | Vector Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_piotrkowatkowski.tiff) |
 
 [Back to top ^](#)
