@@ -20,7 +20,9 @@
 | 9 | design modo | 07/08/2014 | http://designmodo.com/linecons-free/ | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo1.tiff) |
 | 10 | Weblays | 07/08/2014 | http://www.webalys.com/minicons/icons-free-pack.php | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo1.tiff) |
 | 11 | Nasty Icons | 07/09/2014 | http://nastyicons.com | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_nastyicons1.tiff) |
-| 12 | design modo | 07/10/2014 | http://www.webalys.com/minicons/icons-free-pack.php | UI Kit| Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo2.tiff) |
-| 12 | Piotr Kowatkowski | 07/10/2014 | http://ikons.piotrkowatkowski.com | Vector Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_piotrkowatkowski.tiff) |
+| 12 | design modo | 07/10/2014 | http://designmodo.github.io/Flat-UI/ | UI Kit| Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designmodo2.tiff) |
+| 13 | Piotr Kowatkowski | 07/10/2014 | http://ikons.piotrkowatkowski.com | Vector Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_piotrkowatkowski.tiff) |
+| 14 | Font Squirrel | 07/10/2014 | http://fontsquirrel.com/fonts/amaranth | Fonts | Formal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_fontsquirrel1.tiff) |
+| 15 | Design Freebies | 07/11/2014 | http://www.designfreebies.com/2011/03/14/solid-ui-kit/ | Fonts | UI Kit | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_designfreebies1.tiff) |
 
 [Back to top ^](#)
