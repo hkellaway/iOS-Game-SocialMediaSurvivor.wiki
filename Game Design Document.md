@@ -94,8 +94,7 @@ _07/11/2014 - 07/11/2014_
 * Create placeholder assets for Main Menu and Gameplay screens
 * Create layout for Main Menu and Gameplay screens in SpriteBuilder
 * Implement main tapping interaction for user on ```SocialMediaStatus``` actions
-* Implement scrolling of ```SocialMediaStream```
-* Implement generation of daily tasks
+* Link clicking to level of popularity meter
 
 #### Week 2
 
@@ -107,6 +106,8 @@ Goal: Finish a playable build
 * Implement connection of ```PopularityMeter``` level to user interaction with ```SocialMediaStatus```es
 * Implement simple Inbox to remind user of daily tasks
 * Implement Game Over state triggered by ```PopularityMeter``` falling below a certain threshold by the end of the day
+* Implement generation of daily tasks
+* Implement scrolling of ```SocialMediaStream```
 
 #### Week 3
 
@@ -115,6 +116,7 @@ _07/21/2014 - 07/25/2014_
 * Finish and polish ```SocialMediaStatus``` user interaction and effect on ```PopularityMeter```
 * Implement multiple days (i.e. levels) being configurable based on speed of ```SocialMediaStream```
 * Implement ranking system for number of days completed successfully by user
+* Consider implementing swipe-left and swipe-right for recirculate/favorite instead of button clicking
 * Playtest!
 
 #### Week 4
@@ -126,6 +128,7 @@ _07/28/2014 - 08/101/2014_
 Goal: Finish core gameplay
 
 * Refine levels
+* Look into status/sentence generators - and/or parsing Twitter
 * Refine Screens further - Main Menu, Gameplay, Inbox, Progress Report, Restart
 * Playtest!
 
