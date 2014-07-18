@@ -29,18 +29,18 @@ Given what topics are trending for the day — re-circulate, favorite, block, an
 
 The gameplay centers around clicking the correct action (re-circulate or favorite) on ```SocialMediaStatus``` objects that are scrolling by; once a ```SocialMediaStatus``` object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing at correctly interacting with/avoiding ```SocialMediaStatus``` objects.
 
-Additionally, users can click a button to check their ``Inbox`` to remind themselves what objectives are listed for that Level - however, ```SocialMediaStatus``` objects will continue to scroll by and opportunities to increase popularity may be missed.
+Additionally, users can click a button to check their ```Inbox``` to remind themselves what objectives are listed for that Level - however, ```SocialMediaStatus``` objects will continue to scroll by and opportunities to increase popularity may be missed.
 
 #### Level Design
 
-Levels are focused around dealing with all of the ```SocialMediaStatus``` updates for the day — either re-circulating, favoriting, blocking, or simply avoiding interaction.
+Levels are focused around dealing with all of the ```SocialMediaStatus``` updates for the day — either re-circulating, favoriting, blocking, or simply avoiding interaction. The day consists of a set amount of seconds (currently 30).
 
 There are several ways that levels increase in difficulty over time:
 
-  1. The ```SocialMediaStream``` where ```SocialMediaStatus```es are displayed will increase in speed each day
-  1. ```SocialMediaStatus```es will have different levels of importance based on who is sharing them and if the content is Positive/Negative/Neutral
+  1. The stream where ```SocialMediaStatus```es are displayed will increase in speed each day
   1. Random rules are introduced in the course of the day - e.g. a new topic needs to be re-circulated
   1. Additional ```SocialMediaPlatform```s will be introduced (e.g. “Twitter” *and* “Pinterest”) that have different circumstances around what should be re-circulated/favorited/avoided
+  1. ```SocialMediaStatus```es will have different levels of importance based on who is sharing them and if the content is Positive/Negative/Neutral
 
 [Back to top ^](#)
 
