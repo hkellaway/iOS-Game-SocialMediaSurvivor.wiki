@@ -51,8 +51,8 @@ There are several ways that levels increase in difficulty over time:
 #### Scenes
 
 * Main Menu (needs continue button to avoid level select when possible)
+* LevelIntro (will list current tasks for the day)
 * Gameplay
-* Inbox (this will list current tasks for the day and, in later levels, new tasks introduced mid-day)
 * Progress Report (as each level is completed, stats and user progress towards next promotion is displayed)
 * Restart (will display: Rank, option to share Rank on real-life social media, ability to restart the game)
 
