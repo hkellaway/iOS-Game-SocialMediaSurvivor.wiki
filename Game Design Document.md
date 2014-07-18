@@ -73,11 +73,10 @@ There are several ways that levels increase in difficulty over time:
 
 * Nodes/Sprites
   * ```SocialMediaStatus```
-    * ```ReCirculate``` button
-    * ```Favorite``` button
-    * ```Block``` button
   * ```PopularityMeter```
   * ```Clock``` (displays how much time is left int he workday)
+  * ```Inbox``` (displays ```Trends``` for the day; can be pulled up anytime while in ```Gameplay```
+  * ```Trend``` (displays text to remind user what should be re-circualatd/favorited)
 
 [Back to top ^](#)
 
