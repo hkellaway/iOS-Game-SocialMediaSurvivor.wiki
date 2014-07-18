@@ -27,9 +27,9 @@ Given what topics are trending for the day — re-circulate, favorite, block, an
 
 #### Gameplay Mechanics
 
-The gameplay centers around clicking the correct action (re-circulate, favorite, block (for spambots)) on ```SocialMediaStatus``` objects that are scrolling by; once a ```SocialMediaStatus``` object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing at correctly interacting with/avoiding ```SocialMediaStatus``` objects.
+The gameplay centers around clicking the correct action (re-circulate or favorite) on ```SocialMediaStatus``` objects that are scrolling by; once a ```SocialMediaStatus``` object has exited the screen, the user has lost the opportunity to interact with that object. A meter will visually indicate to users how well the player is doing at correctly interacting with/avoiding ```SocialMediaStatus``` objects.
 
-Additionally, users can click a button to head to another screen where the objectives for the level are listed - however, ```SocialMediaStatus``` objects will continue to scroll by and opportunities to increase popularity may be missed.
+Additionally, users can click a button to check their ``Inbox`` to remind themselves what objectives are listed for that Level - however, ```SocialMediaStatus``` objects will continue to scroll by and opportunities to increase popularity may be missed.
 
 #### Level Design
 
