@@ -12,26 +12,25 @@ There are actually aspects of my life story that I didn't go over in our group s
 
 Ashu's Notes
 
-Triplet
-Education = way out of low income
-Math teacher recommended CS, was new in school the next year
-Had a sense that programming gave power
-Senior year didn't take to CS
-Teacher said "no you shouldn't major in it"
-Liked problem solving so studied anyways in college
-Determined to study CS
-Freshman year in college, taught better
-Minored in gender studies
-Put self through college
-Worked at non-profit to help with website
-Wellesley center for women -> got started now working for non-profits
-Moved to town with no tech jobs, worked at deli
-Volunteered at non-profit, media education non profit
-Moved to NY, wanted a big town
-Got job at non-profit that studied low income populations. Was the same non-profit that ran kindergarten program attended.
-Became less and less programming, enjoyed coding too much, wanted to get back to it
-Wants to break back into tech industry
-CUNY Graduated center - liberal studies with focus in digital humanities, not your usual programmer
-Wants to work at a startup
-Likes idea of a flat organization
-Social good startup
+* Triplet
+* Education = way out of low income
+* Math teacher recommended CS, was new in school the next year
+* Had a sense that programming gave power
+* Senior year didn't take to CS
+* Teacher said "no you shouldn't major in it"
+* Liked problem solving so studied anyways in college
+* Determined to study CS
+* Freshman year in college, taught better
+* Minored in gender studies
+* Put self through college
+* Worked at non-profit to help with website - Wellesley center for women -> got started now working for non-profits
+* Moved to town with no tech jobs, worked at deli
+* Volunteered at non-profit, media education non profit
+* Moved to NY, wanted a big town
+* Got job at non-profit that studied low income populations. Was the same non-profit that ran pre-school program attended.
+* Became less and less programming, enjoyed coding too much, wanted to get back to it
+* Wants to break back into tech industry
+* CUNY Graduate Center - liberal studies with focus in digital humanities, not your usual programmer
+* Wants to work at a startup
+* Likes idea of a flat organization
+* Social good startup
