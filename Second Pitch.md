@@ -2,6 +2,8 @@
 
 *One sentence non-generic summary of your game*
 
+In **Social Media Star**, you are in charge of maintaining an important company’s social media feed - make sure you only share what’s trending to keep your job!
+
 ### Monetization Strategy
 
 *How will you make money*
