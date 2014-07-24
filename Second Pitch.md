@@ -17,9 +17,15 @@ This game will be priced at 0.99 cents.
 
 *How will your game go viral*
 
+Players are most likely already familiar with social media - they will be provided the opportunity to share their **Social Media Star** experience on their real-life Social Media accounts.
+
 ### Retention
 
 *How will you retain users*
+
+The gameplay itself is designed to be addictive in its simplicity (think Dots). There are opportunities to potentially send users Push Notifications to remind them that they’re ‘Late for Work’. Another idea is to send users humorous emails about what is trending for the day to spark interest.
+
+Future iterations could scrape actual Tweets from users who provide their handle and tweet with the game’s hashtag - users could become engaged with the idea of seeing their own content in the game.
 
 ### Your Task
 
