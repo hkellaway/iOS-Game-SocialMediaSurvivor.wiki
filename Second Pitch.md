@@ -1,5 +1,8 @@
 ### Summary of Game
 
+This game will be of interest to players who like simple, one-handed games - games they can play on the train, while in waiting rooms, etc. What is attractive about this game is that it resembles environments that many players are used to seeing - social media feeds on Twitter, Facebook, etc. Users can immediately relate to the rush that comes with retweeting or Like-ing a popular status and gaining Followers in return.
+
+
 *One sentence non-generic summary of your game*
 
 In **Social Media Star**, you are in charge of maintaining an important company’s social media feed - make sure you only share what’s trending to keep your job!
@@ -7,6 +10,8 @@ In **Social Media Star**, you are in charge of maintaining an important company�
 ### Monetization Strategy
 
 *How will you make money*
+
+This game will be priced at 0.99 cents.
 
 ### Virality
 
