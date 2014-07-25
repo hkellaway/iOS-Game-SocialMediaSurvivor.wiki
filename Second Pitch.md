@@ -19,25 +19,30 @@ This game will be priced at 0.99 cents.
 
 Players are most likely already familiar with social media - they will be provided the opportunity to share their **Social Media Star** experience on their real-life Social Media accounts.
 
+There is also a potential for this game to strike a humorous note with players - which will make it more likely for users to share with their friends.
+
 ### Retention
 
 *How will you retain users*
 
-The gameplay itself is designed to be addictive in its simplicity (think Dots). There are opportunities to potentially send users Push Notifications to remind them that they’re ‘Late for Work’. Another idea is to send users humorous emails about what is trending for the day to spark interest.
+The gameplay itself is designed to be addictive in its simplicity (think Dots). There are opportunities to potentially send users Push Notifications to remind them that they’re “Late for Work”. Another idea is to send users humorous emails about what is trending for the day to spark interest.
 
 Future iterations could scrape actual Tweets from users who provide their handle and tweet with the game’s hashtag - users could become engaged with the idea of seeing their own content in the game.
 
 ### Your Task
 
-Armed with this, you can craft a pitch that contains this information in some order.
+*Convey all four pieces of info in your pitch, but architect it in your own way.*
 
-Note that you could give a pitch in the following bland generic format:
+This game was created to appeal to the crowd that is already using social media - especially Twitter — which is a big crowd. The interface will be familiar, but fun - it will be simple (like Dots) and humorous (like Dumb Ways to Die). The game will make a logical leap from sharing social media content in the game to sharing content on real-life social media, which will help with virality. Also, future iterations aim to integrate users’ Twitter content into the game and Tweet about that.
 
-"My game is ....  My monetization strategy is ... I plan to go viral by.... I will retain users by... In summary ..."
 
-That's pretty bland and not terribly memorable.  
-Your task:  convey all four pieces of info in your pitch, but architect it in your own way.
+Ideas: change the ordering
 
-### Original Pitch
+### Original Pitch Video
 
 [Harlan.MP4](http://web.mit.edu/~tleng/www/pitches/Harlan.MP4)
+
+* random movement
+* So's
+* more volume
+* more dynamic hand movement
