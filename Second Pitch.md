@@ -33,7 +33,7 @@ Future iterations could scrape actual Tweets from users who provide their handle
 
 *Convey all four pieces of info in your pitch, but architect it in your own way.*
 
-This game was created to appeal to the crowd that is already using social media - especially Twitter — which is a big crowd. The interface will be familiar, but fun - it will be simple (like Dots) and humorous (like Dumb Ways to Die). The game will make a logical leap from sharing social media content in the game to sharing content on real-life social media, which will help with virality. Also, future iterations aim to integrate users’ Twitter content into the game and Tweet about that.
+This game was created to appeal to the crowd that is already using social media - especially Twitter — which is a big crowd. The interface will be familiar, but fun - it will be simple (like Dots) and humorous (like Dumb Ways to Die). The game will make a logical leap from sharing social media content in the game to sharing content on real-life social media, which will help with virality. Additionally, there's a great monetization opportunity with the content of the tweets in the game; companies could make very organic advertisements of their own products of hashtags in a place that already has user attention and the feel of social media sharing. **Social Media Star** has a unique opportunity to 
 
 
 Ideas: change the ordering
