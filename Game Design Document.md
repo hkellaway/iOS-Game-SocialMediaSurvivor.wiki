@@ -53,8 +53,6 @@ There are several ways that levels increase in difficulty over time:
 * Main Menu (needs continue button to avoid level select when possible)
 * LevelIntro (will list current tasks for the day)
 * Gameplay
-* Progress Report (as each level is completed, stats and user progress towards next promotion is displayed)
-* Restart (will display: Rank, option to share Rank on real-life social media, ability to restart the game)
 
 #### Controls/Input
 
@@ -68,8 +66,7 @@ There are several ways that levels increase in difficulty over time:
   * Main Menu
   * Gameplay
   * Inbox
-  * Progress Report
-  * Restart
+  * Level Over Popup
 
 * Nodes/Sprites
   * ```SocialMediaStatus```
@@ -77,6 +74,11 @@ There are several ways that levels increase in difficulty over time:
   * ```Clock``` (displays how much time is left int he workday)
   * ```Inbox``` (displays ```Trends``` for the day; can be pulled up anytime while in ```Gameplay```
   * ```Trend``` (displays text to remind user what should be re-circualatd/favorited)
+  * ```LevelOverPopup```
+
+* Classes
+ * ```GameState```
+ * ```Level```  
 
 [Back to top ^](#)
 
