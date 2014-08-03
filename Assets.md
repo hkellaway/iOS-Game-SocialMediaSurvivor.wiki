@@ -16,7 +16,7 @@
 
 | ID | Source | Date | Link | Type | License | Proof |
 |----|--------|------|------|------|---------|-------|
-|   |   |   |   |   |   |   |
+| 1 | Piotr Kowatkowski | 07/10/2014 | http://ikons.piotrkowatkowski.com | Vector Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_piotrkowatkowski.tiff) |
 |   |   |   |   |   |   |   |
 
 [Back to top ^](#)
