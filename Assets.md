@@ -14,10 +14,9 @@
 | 3 | Font Squirrel | 08/10/2014 | http://fontsquirrel.com/fonts/ubuntu | Fonts | Formal - Include License/Don't Modify font name | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_fontsquirrel1.tiff) |
 
 
-| ID | SOURCE | DATE | LINK | TYPE |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| ID | Source | Date | Link | Type | License | Proof |
+|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
 
 [Back to top ^](#)
