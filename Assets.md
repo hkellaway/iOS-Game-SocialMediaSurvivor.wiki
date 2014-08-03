@@ -9,6 +9,11 @@
 
 | ID | Source | Date | Link | Type | License | Proof |
 | :- | :------| :--- | :--- | :--- | :------ | :---- |
+| 1 | Piotr Kowatkowski | 07/10/2014 | http://ikons.piotrkowatkowski.com | Vector Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_piotrkowatkowski.tiff) |
+| 2 | Font Squirrel | 08/10/2014 | http://fontsquirrel.com/fonts/ubuntu | Fonts | Formal - Include License/Don't Modify font name | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_fontsquirrel1.tiff) |
+
+| ID | Source | Date | Link | Type | License | Proof |
+| :- | :------| :--- | :--- | :--- | :------ | :---- |
 | 1 | App Icon Template | 07/08/2014 | http://appicontemplate.com/ | Line Icons | Informal | [Asset Proof: App Icon Template](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_appicontemplate.tiff) |
 | 2 | Pixeden | 07/08/2014 | http://www.pixeden.com/media-icons/tab-bar-icons-ios-7 | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_pixeden1.tiff) |
 | 3 | Pixeden | 07/08/2014 | http://www.pixeden.com/media-icons/tab-bar-icons-ios-7-vol2 | Line Icons | Informal | [Screenshot](https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_pixeden2.tiff) |
