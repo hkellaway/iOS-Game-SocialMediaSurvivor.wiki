@@ -46,3 +46,7 @@ Ideas: change the ordering
 * So's
 * more volume
 * more dynamic hand movement
+
+## Second Pitch Video
+
+[MVI_0705.MP4](http://web.mit.edu/~tleng/www/Harlan/MVI_0705.MP4)
