@@ -39,18 +39,18 @@ The Refugre Restrooms app is a complement to the Refugre Restrooms web applicati
 Navigation will be handled through a *Tab Bar Controller* with these options options: *Map*, *Search*, *Settings*
 
 - ```RRMapViewController``` - displays a map with pins around your location or the last location you search if Location Services are disabled
-    - *MapKit``` View*
+    - *MapKit  View*
     - *Tab Bar Button (+)*
 - ```RRAddViewController``` - displays a simple form for adding a new restroom to the map
     - *Labels*
     - *Text Fields*
     - *Checkboxes*
-    - *Yes/No* toggle for Safety rating
+    - *Yes/No* toggle for Safety Rating
     - etc.
 - ```RRSearchViewController``` - provides a search box and table view of results
     - *Search Bar*
     - *Table View* for results
-- ```RRDetailsViewController``` - displays the detils of any pin double-tapped or a search result tapped [(Image)] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
+- ```RRDetailsViewController``` - displays the details of any pin pop-over that is tapped or a search result tapped [(Image)] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
     - *Labels*
     - *Images*
     - etc.
@@ -66,7 +66,7 @@ Navigation will be handled through a *Tab Bar Controller* with these options opt
 
 ### Milestones
 
-Minimum Viable Product: The most bare bones form of this app would simply allow you to to search a location and display the closest results in a table. Additionally, details (such as if the restroom is accessible, comments, etc.) should be viewable if they select a restroom. 
+Minimum Viable Product: The most bare bones form of this app would simply allow you to to search a location and display the closest results in a table. If a search record is selected, details for that restroom will be displayed in a separate view.
 
 The next step up is displaying results on a map. The next step is to integrate Location Services - and prompting the user to allow/disallow/never ask again as well as marking this in their Settings for the app. The next step up is being able to allow users to enter their own records. The next level would be to allow users to make comments on listings already made (the web application uses Disqus for this).
 
@@ -81,6 +81,7 @@ The next step up is displaying results on a map. The next step is to integrate L
 - Change the landing screen to be a map (it can be centered on an arbitrary location for now such as 1 Embarcadero Center) with pins display location records
 - Allow users to click on pins to get a pop-over of the name and address
 - A click on a pop-over should bring the user to the record for that restroom
+- Automated testing..
 
 #### Milestone 3
 
@@ -91,7 +92,9 @@ The next step up is displaying results on a map. The next step is to integrate L
 
 - Allow users to create new records and verify these are POSTed to the Refugre Restrooms server
 
-#### Milestone 5 - Nice to Have
+#### Milestone 5
+
+*Nice to haves*
 
 - Add an option to the settings page to automatically filter pins displayed and search by accessibility
 - Add the ability for users to add comments to existing records (need to talk to Refuge creator about how this would would work with existing Disqus comments)
