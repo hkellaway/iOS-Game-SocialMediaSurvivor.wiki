@@ -20,6 +20,8 @@
 
 #### Purpose
 
+The Refugre Restrooms app is a complement to the Refugre Restrooms web application - a resource that allows transgender, intersex, and gender non-conforming individuals to find and tag safe and accessible restrooms. While the web application is functional, a mobile application could serve as a more natural experience to tag and find restrooms on-the-go.
+
 
 [Back to top ^](#)
 
@@ -29,9 +31,8 @@
 
 #### Design
 
-[Mockup V1] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-mockup-v1.tiff)
-
-*
+* Attached is the first mockup for the app screens: [Mockup V1] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-mockup-v1.tiff)
+* The mockup was run by the creator of refugerestrooms.org - she indicated she's like the details scene (when a bathroom is selected) to look more like the screen on this thread: https://github.com/RefugeRestrooms/refugerestrooms/issues/20 [Image] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
 *
 *
 
