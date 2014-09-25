@@ -36,13 +36,29 @@ The Refugre Restrooms app is a complement to the Refugre Restrooms web applicati
 
 #### Classes
 
-Navigation will be handled through a *Tab Bar Controller* with 3 options: Map, Search, Settings
+Navigation will be handled through a *Tab Bar Controller* with these options options: *Map*, *Search*, *Settings*
 
-* ```RRMapViewController``` - displays a map with pins around your location or the last location you search if Location Services are disabled
-* ```RRAddViewController``` - displays a simple form for adding a new restroom to the map
-* ```RRSearchViewController``` - provides a search box and table view of results
-* ```RRDetailsViewController``` - displays the detils of any pin double-tapped or a search result tapped [(Image)] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
-* ```RRSettingsViewController``` - displays the settings a user has the option to change (e.g. Location Services being enabled)
+- ```RRMapViewController``` - displays a map with pins around your location or the last location you search if Location Services are disabled
+    - *MapKit``` View*
+    - *Tab Bar Button (+)*
+- ```RRAddViewController``` - displays a simple form for adding a new restroom to the map
+    - *Labels*
+    - *Text Fields*
+    - *Checkboxes*
+    - *Yes/No* toggle for Safety rating
+    - etc.
+- ```RRSearchViewController``` - provides a search box and table view of results
+    - *Search Bar*
+    - *Table View* for results
+- ```RRDetailsViewController``` - displays the detils of any pin double-tapped or a search result tapped [(Image)] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
+    - *Labels*
+    - *Images*
+    - etc.
+- ```RRSettingsViewController``` - displays the settings a user has the option to change (e.g. Location Services being enabled)
+    - *Labels*
+    - *Toggles*
+    - etc.
+
 
 [Back to top ^](#)
 
@@ -50,71 +66,35 @@ Navigation will be handled through a *Tab Bar Controller* with 3 options: Map, S
 
 ### Milestones
 
-Minimum Viable Product: 
+Minimum Viable Product: The most bare bones form of this app would simply allow you to to search a location and display the closest results in a table. Additionally, details (such as if the restroom is accessible, comments, etc.) should be viewable if they select a restroom. 
+
+The next step up is displaying results on a map. The next step is to integrate Location Services - and prompting the user to allow/disallow/never ask again as well as marking this in their Settings for the app. The next step up is being able to allow users to enter their own records. The next level would be to allow users to make comments on listings already made (the web application uses Disqus for this).
 
 #### Milestone 1 
 
-_07/11/2014 - 07/11/2014_
-
-* Create placeholder assets for Main Menu and Gameplay screens
-* Create layout for Main Menu and Gameplay screens in SpriteBuilder
-* Implement main tapping interaction for user on ```SocialMediaStatus``` actions
-* Link clicking to level of popularity meter
+- Figure out strategy for fetching (and perhaps retaining) any data from the Refuge Restrooms API http://www.refugerestrooms.org/api/docs/
+- Create a Search view with a search bar that populates a Table View accordingly
+- Understand how to incorporate some automated testing!
 
 #### Milestone 2
 
-_07/14/2014 - 07/18/2014_
-
-Goal: Finish a playable build
-
-* Implement generation of ```SocialMediaStatus``` content based on tasks
-* Implement connection of ```PopularityMeter``` level to user interaction with ```SocialMediaStatus```es
-* Implement simple Inbox to remind user of daily tasks
-* Implement Game Over state triggered by ```PopularityMeter``` falling below a certain threshold by the end of the day
-* Implement generation of daily tasks
-* Implement scrolling of ```SocialMediaStream```
+- Change the landing screen to be a map (it can be centered on an arbitrary location for now such as 1 Embarcadero Center) with pins display location records
+- Allow users to click on pins to get a pop-over of the name and address
+- A click on a pop-over should bring the user to the record for that restroom
 
 #### Milestone 3
 
-_07/21/2014 - 07/25/2014_
-
-* Finish and polish ```SocialMediaStatus``` user interaction and effect on ```PopularityMeter```
-* Implement multiple days (i.e. levels) being configurable based on speed of ```SocialMediaStream```
-* Implement ranking system for number of days completed successfully by user
-* Consider implementing swipe-left and swipe-right for recirculate/favorite instead of button clicking
-* Playtest!
+- Leverage location services! When the user first open their app, prompt to use location services. Mark this setting on their Settings page.
+- For users who indicate that Location Services can be used - have the app open centered on their current location and display them on the map
 
 #### Milestone 4
 
-_07/28/2014 - 08/101/2014_
+- Allow users to create new records and verify these are POSTed to the Refugre Restrooms server
 
-(7/28 - 8/1/2014)
+#### Milestone 5 - Nice to Have
 
-Goal: Finish core gameplay
-
-* Refine levels
-* Look into status/sentence generators - and/or parsing Twitter
-* Refine Screens further - Main Menu, Gameplay, Inbox, Progress Report, Restart
-* Playtest!
-
-#### Milestone 5
-
-_08/04/2014 - 08/08/2014_
-
-* Implement storyline around introduction of new social media applications
-* Update Inbox scene to accommodate displaying tasks for multiple social media applications
-* Determine what other polish is needed
-
-#### Milestone 6
-
-_08/11/2014 - 08/15/2014_
-
-Goal: Finish polishing
-
-* Integrate analytics
-* Screenshots
-* Write game description for App store
-* Play around with Apportable to see if Android release is feasible
+- Add an option to the settings page to automatically filter pins displayed and search by accessibility
+- Add the ability for users to add comments to existing records (need to talk to Refuge creator about how this would would work with existing Disqus comments)
 
 
 [Back to top ^](#)
