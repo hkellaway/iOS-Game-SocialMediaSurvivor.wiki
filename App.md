@@ -32,13 +32,18 @@ The Refugre Restrooms app is a complement to the Refugre Restrooms web applicati
 #### Design
 
 * Attached is the first mockup for the app screens: [Mockup V1] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-mockup-v1.tiff)
-* The mockup was run by the creator of refugerestrooms.org - she indicated she's like the details scene (when a bathroom is selected) to look more like the screen on this thread: https://github.com/RefugeRestrooms/refugerestrooms/issues/20 [Image] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
+* The mockup was run by the creator of refugerestrooms.org - she indicated she's like the details scene (when a bathroom is selected) to look more like the screen on this thread: https://github.com/RefugeRestrooms/refugerestrooms/issues/20 [(Image)] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
 *
 *
 
 #### Classes
 
-* ```RRViewController```
+* ```RRMapViewController```
+* ```RRAddViewController```
+* ```RRSearchViewController```
+* ```RRDetailsViewController```
+* ```RRSettingsViewController```
+
 
 [Back to top ^](#)
 
