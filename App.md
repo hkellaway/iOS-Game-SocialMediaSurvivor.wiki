@@ -20,7 +20,7 @@
 
 #### Purpose
 
-The Refugre Restrooms app is a complement to the Refugre Restrooms web application - a resource that allows transgender, intersex, and gender non-conforming individuals to find and tag safe and accessible restrooms. While the web application is functional, a mobile application could serve as a more natural experience to tag and find restrooms on-the-go.
+The Refuge Restrooms app is a complement to the Refugre Restrooms web application - a resource that allows transgender, intersex, and gender non-conforming individuals to find and tag safe and accessible restrooms. While the web application is functional, a mobile application could serve as a more natural experience to tag and find restrooms on-the-go.
 
 
 [Back to top ^](#)
