@@ -29,7 +29,7 @@
 
 #### Design
 
-(Mockup V1) [https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/assetproof_freesounds2.tiff]
+[Mockup V1 (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-mockup-v1.tiff)
 
 *
 *
