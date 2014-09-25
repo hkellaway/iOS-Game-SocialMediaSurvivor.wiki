@@ -32,18 +32,17 @@ The Refugre Restrooms app is a complement to the Refugre Restrooms web applicati
 #### Design
 
 * Attached is the first mockup for the app screens: [Mockup V1] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-mockup-v1.tiff)
-* The mockup was run by the creator of refugerestrooms.org - she indicated she's like the details scene (when a bathroom is selected) to look more like the screen on this thread: https://github.com/RefugeRestrooms/refugerestrooms/issues/20 [(Image)] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
-*
-*
+* The mockup was run by the creator of refugerestrooms.org - she indicated she'd like the Details scene (when a bathroom is selected) to look more like the screen on this thread: https://github.com/RefugeRestrooms/refugerestrooms/issues/20 [(Image)] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
 
 #### Classes
 
-* ```RRMapViewController```
-* ```RRAddViewController```
-* ```RRSearchViewController```
-* ```RRDetailsViewController```
-* ```RRSettingsViewController```
+Navigation will be handled through a *Tab Bar Controller* with 3 options: Map, Search, Settings
 
+* ```RRMapViewController``` - displays a map with pins around your location or the last location you search if Location Services are disabled
+* ```RRAddViewController``` - displays a simple form for adding a new restroom to the map
+* ```RRSearchViewController``` - provides a search box and table view of results
+* ```RRDetailsViewController``` - displays the detils of any pin double-tapped or a search result tapped [(Image)] (https://github.com/mgwu-students/harlan-kellaway/raw/master/Images/app-details-scene1.jpeg)
+* ```RRSettingsViewController``` - displays the settings a user has the option to change (e.g. Location Services being enabled)
 
 [Back to top ^](#)
 
