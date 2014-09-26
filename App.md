@@ -12,6 +12,7 @@
     * [Milestone 3](#milestone-3)
     * [Milestone 4](#milestone-4)
     * [Milestone 5](#milestone-5)
+    * [Milestone 6](#milestone-6)
 
 ---
 
@@ -98,5 +99,10 @@ The next step up is displaying results on a map. The next step is to integrate L
 - Add an option to the settings page to automatically filter pins displayed and search by accessibility
 - Add the ability for users to add comments to existing records (need to talk to Refuge creator about how this would would work with existing Disqus comments)
 
+
+### Milestone 6
+
+- Integrate users saving their favorites
+- Have favorites be available without a Wifi connection! (CoreData)
 
 [Back to top ^](#)
