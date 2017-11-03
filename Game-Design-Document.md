@@ -27,7 +27,7 @@
 Pirates
 
 #### Genre
-Puzzle / Strategy / Social
+Tactical / Competitive / Simulation
 
 #### Objective
 
