@@ -2,6 +2,8 @@
 
 ## Table of Contents
   * [Game Design](#game-design)
+    * [Title](#title)
+    * [Genre](#genre)
     * [Objective](#objective)
     * [Gameplay Mechanics](#gameplay-mechanics)
     * [Level Design](#level-design)
@@ -20,6 +22,12 @@
 ---
 
 ### Game Design
+
+#### Title
+Pirates
+
+#### Genre
+Puzzle / Strategy / Social
 
 #### Objective
 
