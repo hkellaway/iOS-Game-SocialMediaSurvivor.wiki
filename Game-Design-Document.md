@@ -2,8 +2,6 @@
 
 ## Table of Contents
   * [Game Design](#game-design)
-    * [Title](#title)
-    * [Genres](#genres)
     * [Objective](#objective)
     * [Gameplay Mechanics](#gameplay-mechanics)
     * [Level Design](#level-design)
@@ -22,13 +20,6 @@
 ---
 
 ### Game Design
-
-#### Title
-Pirates
-
-#### Genres
-Tactical, competitive, simulation
-
 #### Objective
 
 Given what topics are trending for the day — re-circulate, favorite, block, and avoid the correct social media statuses (akin to re-tweeting, re-pinning, re-tumbling popular content) to maintain the social popularity of the company you work for. The social popularity of the company cannot fall below a certain threshold, or the player is fired.
