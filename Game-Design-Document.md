@@ -3,7 +3,7 @@
 ## Table of Contents
   * [Game Design](#game-design)
     * [Title](#title)
-    * [Genre](#genre)
+    * [Genres](#genres)
     * [Objective](#objective)
     * [Gameplay Mechanics](#gameplay-mechanics)
     * [Level Design](#level-design)
@@ -26,8 +26,8 @@
 #### Title
 Pirates
 
-#### Genre
-Tactical / Competitive / Simulation
+#### Genres
+Tactical, competitive, simulation
 
 #### Objective
 
